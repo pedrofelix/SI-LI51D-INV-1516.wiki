@@ -9,7 +9,7 @@
 
 ### Sábado, dia 20 de Fevereiro
 
-* 11:00-12:00 - disponível, colocar número de grupo e dos alunos
+* 11:00-12:00 - grupo 10 (40292 e 39591)
 * 12:00-13:00 - disponível, colocar número de grupo e dos alunos
 
 ### 2ª-feira, dia 22 de Fevereiro
