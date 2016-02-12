@@ -2,6 +2,16 @@
 
 ## Turma LI51D
 
+### 6ª-feira, dia 19 de Fevereiro
+
+* 18:00-19:00 - disponível, colocar número de grupo e dos alunos
+* 19:00-20:00 - disponível, colocar número de grupo e dos alunos
+
+### Sábado, dia 20 de Fevereiro
+
+* 11:00-12:00 - disponível, colocar número de grupo e dos alunos
+* 12:00-13:00 - disponível, colocar número de grupo e dos alunos
+
 ### 2ª-feira, dia 22 de Fevereiro
 
 * 9:30-10:30 - disponível, colocar número de grupo e dos alunos
@@ -14,15 +24,6 @@
 * 18:00-19:00 - disponível, colocar número de grupo e dos alunos
 * 19:00-20:00 - disponível, colocar número de grupo e dos alunos
 
-### 4ª-feira, dia 24 de Fevereiro
-
-* 18:00-19:00 - disponível, colocar número de grupo e dos alunos
-* 19:00-20:00 - disponível, colocar número de grupo e dos alunos
-
-### 5ª-feira, dia 25 de Fevereiro
-
-* 18:30-19:30 - disponível, colocar número de grupo e dos alunos
-* 19:30-20:30 - disponível, colocar número de grupo e dos alunos
 
 
 
