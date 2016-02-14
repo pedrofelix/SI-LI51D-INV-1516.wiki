@@ -22,7 +22,7 @@
 * 16:00-17:00 - grupo 11 (35479, 36238 e 39119)
 * 17:00-18:00 - grupo 9 (39243, 40669, 40685)
 * 18:00-19:00 - disponível, colocar número de grupo e dos alunos
-* 19:00-20:00 - disponível, colocar número de grupo e dos alunos
+* 19:00-20:00 - grupo 1 (40640, 40653, 41087)
 
 
 
