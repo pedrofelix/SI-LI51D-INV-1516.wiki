@@ -4,8 +4,8 @@
 
 ### 6ª-feira, dia 19 de Fevereiro
 
-* 18:00-19:00 - disponível, colocar número de grupo e dos alunos
-* 19:00-20:00 - disponível, colocar número de grupo e dos alunos
+* 18:00-19:00 - reservado
+* 19:00-20:00 - reservado
 
 ### Sábado, dia 20 de Fevereiro
 
