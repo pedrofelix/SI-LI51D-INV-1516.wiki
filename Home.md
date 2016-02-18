@@ -11,7 +11,7 @@
 
 * 11:00-12:00 - grupo 10 (40292 e 39591)
 * 12:00-13:00 - grupo 12 (40595 e 40699)
-* 13:00-14:00 - disponível, colocar número de grupo e de aluno
+* 13:00-14:00 - grupo 5 (38252, 38862 e 39265)
 
 ### 2ª-feira, dia 22 de Fevereiro
 
